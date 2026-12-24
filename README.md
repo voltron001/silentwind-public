@@ -1,5 +1,7 @@
 # SilentWind
 
+SilentWind Public Repository v1.0
+
 ### Encrypted. End-to-End. Private. Peer-Identified. 
 
 Last Updated: October 10, 2026
