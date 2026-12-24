@@ -1,0 +1,129 @@
+# Security Policy
+
+**Project:** SilentWind  
+**Organization:** CyberFX Secure  
+**Maintainer:** Alex Arda Akyuz, M.S.  
+**Last Updated:** December 23, 2026
+
+## 1. Our Commitment to Security
+
+CyberFX Secure takes the security of SilentWind seriously. We welcome responsible security research and appreciate reports that help us identify, understand, and remediate vulnerabilities.
+
+SilentWind is designed around client-side encryption, peer-identified identities, and privacy-conscious communication architecture. We recognize that security is an ongoing process and that no software can be guaranteed to be vulnerability-free.
+
+## 2. Reporting a Vulnerability
+
+**Preferred reporting channel: GitHub Private Vulnerability Reporting.**
+
+If private vulnerability reporting is enabled for this repository, use GitHub's **Report a vulnerability** feature.
+
+Repository:
+https://github.com/voltron001/silentwind-public
+
+Please do not disclose suspected vulnerabilities through public GitHub issues, discussions, or pull requests.
+
+If GitHub Private Vulnerability Reporting is unavailable, contact the repository owner privately through GitHub to request an appropriate reporting channel. Do not publish sensitive technical details while waiting for a secure channel.
+
+## 3. Information to Include
+
+Please include as much of the following information as possible:
+
+- Description of the suspected vulnerability.
+- Affected component, version, or commit.
+- Potential security impact.
+- Reproduction steps.
+- Proof of concept, where safe and appropriate.
+- Expected versus observed behavior.
+- Relevant logs or screenshots with sensitive information redacted.
+- Any known exploitation circumstances.
+
+Please never include passwords, authentication tokens, private keys, production secrets, or unnecessary personal information.
+
+## 4. Scope
+
+Reports involving the following areas are welcome:
+
+- Authentication and credential management.
+- Cryptographic implementation and key management.
+- Message confidentiality and integrity.
+- Peer identity verification.
+- Contact discovery and key substitution.
+- Role-based access control.
+- Unauthorized access and privilege escalation.
+- Message replay and delivery manipulation.
+- Relay infrastructure and signaling.
+- Sensitive metadata exposure.
+- Local application security.
+- Data retention and unintended information disclosure.
+
+The public repository contains documentation and selected architectural information. The complete private implementation is not necessarily available in this repository.
+
+## 5. Researcher Guidelines
+
+Security researchers are requested to:
+
+- Act in good faith.
+- Avoid accessing or modifying another person's data.
+- Avoid disrupting services or degrading availability.
+- Avoid denial-of-service testing.
+- Avoid social engineering and phishing.
+- Test only systems they own or are explicitly authorized to assess.
+- Stop testing if sensitive information or unauthorized access is encountered.
+- Report findings privately and allow reasonable time for remediation.
+
+Testing production systems is not authorized without separate written permission.
+
+## 6. Response and Remediation
+
+CyberFX Secure will make reasonable efforts to:
+
+- Acknowledge reports within five business days.
+- Review and validate submitted findings.
+- Communicate with the researcher where clarification is needed.
+- Assess severity and potential impact.
+- Develop and test appropriate remediation.
+- Coordinate responsible public disclosure.
+
+These are response targets, not guaranteed resolution deadlines.
+
+## 7. Coordinated Disclosure
+
+We request that researchers avoid public disclosure until a remediation plan has been agreed upon.
+
+When appropriate, we will coordinate disclosure timing and provide acknowledgment to researchers who request recognition.
+
+SilentWind does not currently operate a paid bug bounty program. Monetary rewards are not guaranteed.
+
+## 8. Out-of-Scope Findings
+
+The following are generally outside the scope of this policy:
+
+- Findings without a demonstrable security impact.
+- Issues requiring an already-compromised device without an additional security boundary failure.
+- Denial-of-service testing.
+- Social engineering and phishing.
+- Physical attacks.
+- Vulnerabilities in unrelated third-party services.
+- General recommendations or missing best-practice controls without demonstrated impact.
+
+This list is not exhaustive. Substantive findings will be considered individually.
+
+## 9. Security Assurance Disclaimer
+
+This policy does not constitute a warranty, certification, penetration-test report, or independent cryptographic audit.
+
+Security properties described in public documentation must be understood according to their documented implementation and validation status.
+
+SilentWind does not currently claim established forward secrecy or post-compromise security for its active messaging protocol.
+
+## 10. Policy Maintenance
+
+This policy may be updated as SilentWind's architecture, deployment model, and security reporting capabilities evolve.
+
+The latest version on the default branch is authoritative.
+
+---
+
+**CyberFX Secure**  
+**SilentWind**  
+Copyright © 2026 Alex Arda Akyuz / CyberFX Secure. All rights reserved.
