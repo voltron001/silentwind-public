@@ -1,6 +1,6 @@
 # SilentWind
 
-### Encrypted. Private. Peer-Identified. 
+### Encrypted. End-to-End. Private. Peer-Identified. 
 
 Last Updated: October 10, 2026
 
